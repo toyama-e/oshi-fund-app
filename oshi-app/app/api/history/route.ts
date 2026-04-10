@@ -10,7 +10,8 @@ export async function GET() {
 
     // 「任意の口座名」という言葉だけが含まれる明細にフィルタリングする
     const oshiOnly = allTransactions.filter((item: any) =>
-      item.remarks.includes("推しへの想い")
+      item.remarks.includes("推しへの想い") ||
+      item.remarks?.includes("振込")
     );
 
     // 成功時：絞り込んだ明細データをJSONで返す
