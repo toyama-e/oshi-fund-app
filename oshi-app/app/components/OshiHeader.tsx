@@ -19,7 +19,7 @@ const SimpleOshiHeader: React.FC = () => {
       />
       
       {/* タイトル部分 */}
-      <h1 style={{ fontSize: '30px' }}>推ししか勝たん貯金</h1>
+      <h1 style={{ fontSize: '42px', fontWeight: '900' }}>推ししか勝たん貯金</h1>
 
       <p>推しへの気持ちを、残高に。</p>
 
@@ -30,7 +30,7 @@ const SimpleOshiHeader: React.FC = () => {
       <p>そのすべてを「等価な入金」として扱います。</p>
       
       {/* 推し情報カード部分 */}
-      <div style={{ backgroundColor: 'white', padding: '20px', margin: '20px 0', borderRadius: '15px', display: 'flex', alignItems: 'center' }}>
+      <div style={{ backgroundColor: 'white', padding: '20px', margin: '20px 0', borderRadius: '15px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
         
         {/* sunabarちゃん (sunabar_cloud.png) の表示 */}
         <img 

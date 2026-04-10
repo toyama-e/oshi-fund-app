@@ -110,7 +110,7 @@ export default function RewardButton({ label, rewardKey, amount }: Props) {
     <button
       onClick={handleClick}
       disabled={loading}
-      className="rounded-xl bg-oshi-main text-white p-4 text-sm"
+      className="rounded-xl bg-oshi-main text-white p-4 text-sm flex-1 whitespace-pre-wrap"
     >
       {loading ? "処理中..." : label}
       {error && <p className="text-xs text-red-500">{error}</p>}

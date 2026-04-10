@@ -98,24 +98,24 @@ export default async function Page() {
         </Link>
 
         {/* 今日の推し活 */}
-        <div>
-          <p className="mb-3 text-sm font-semibold text-oshi-main text-center">
+        <div className="mb-0">
+          <p className="mb-3 text-lg font-semibold text-oshi-main text-center mt-6">
             今日の推し活
           </p>
 
-          <div className="grid grid-cols-3 gap-1">
+          <div className="flex flex-row gap-2">
             <RewardButton
-              label="コールをちゃんとした+100円"
+              label={"コールをちゃんとした\n+100円"}
               rewardKey="call"
               amount={100}
             />
             <RewardButton
-              label="静かに推しのことを想った+100円"
+              label={"静かに推しを想った\n+100円"}
               rewardKey="think"
               amount={100}
             />
             <RewardButton
-              label="推しの魅力を語った+100円"
+              label={"推しの魅力を語った\n+100円"}
               rewardKey="talk"
               amount={100}
             />
