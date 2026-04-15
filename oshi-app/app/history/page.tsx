@@ -80,9 +80,8 @@ export default function HistoryPage() {
                 // 💡 修正ポイント：
                 // 「金額がマイナス（出金）」かつ「送金関連のキーワードがある」場合のみピンクにする
                 // これにより、プラスの「振替（課金）」は水色のままになります
-                const isSentToOshi = 
-                  item.amount < 0 && 
-                  (item.remarks?.includes("スナバ") || item.remarks?.includes("振込"));
+                const isSentToOshi =
+                  item.remarks?.includes("スナバ") || item.remarks?.includes("振込");
 
                 return (
                   <div key={i} className="flex justify-between items-center border-b border-pink-50 pb-4 last:border-0 last:pb-0">

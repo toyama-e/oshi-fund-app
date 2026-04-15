@@ -31,7 +31,7 @@ export default function SacrificeButton() {
   };
 
   return (
-    <div className="mt-12 px-2 pb-10">
+    <div className="mt-4 px-2 pb-10">
       <button
         onClick={handleSacrifice}
         disabled={isLoading || isCompleted} // 完了後も無効化
@@ -46,17 +46,17 @@ export default function SacrificeButton() {
         `}
       >
         <div className="flex flex-col items-center gap-1">
-          <span className="text-xl font-black tracking-tighter italic">
+          <span className="text-3xl font-black tracking-tighter italic">
             {isLoading ? "愛 を 届 け 中 . . . 💕" : isCompleted ? "想 い は 届 き ま し た 🕊️" : "無理、好き過ぎる……！"}
           </span>
           {!isLoading && !isCompleted && (
             <>
-              <span className="text-[10px] font-bold opacity-90 leading-tight">
+              <span className="text-sm font-bold opacity-90 leading-tight">
                 溢れ出すこの想いを、すべて推しに捧げる
               </span>
               <div className="flex gap-1 mt-1">
                 <span className="animate-ping">✨</span>
-                <span className="text-[9px] uppercase tracking-widest font-light">
+                <span className="text-sm uppercase tracking-widest font-light">
                   Send all my love to OSHI
                 </span>
                 <span className="animate-ping">✨</span>
@@ -73,7 +73,7 @@ export default function SacrificeButton() {
         </p>
       )}
 
-      <p className="text-[10px] text-center text-gray-400 mt-3 italic">
+      <p className="text-sm text-gray-700 font-semibold mt-3 whitespace-nowrap flex justify-center">
         ※ボタンを押すと、口座の全額が即座に事務所へ送金（献上）されます。
       </p>
     </div>

@@ -3,10 +3,7 @@ import { executeDevilTransfer } from "@/lib/oshi-transfer";
 
 export async function POST() {
   try {
-    const result = await executeDevilTransfer({
-      oshiAccountId: process.env.SUNABAR_OSHIKATSU_ACCOUNT_ID!,
-      parentAccountId: process.env.SUNABAR_PARENT_ACCOUNT!,
-    });
+    const result = await executeDevilTransfer();
     console.log("oshi:", process.env.SUNABAR_OSHIKATSU_ACCOUNT_ID);
     console.log("parent:", process.env.SUNABAR_PARENT_ACCOUNT);
 
